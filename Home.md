@@ -4,13 +4,13 @@
 - In order to be able to compile the VirtualBiosMod and add features you will require to have a 64bit linux OS preferably Ubuntu 18LTS and install development tools
 1. sudo apt update
 2. sudo apt upgrade
-3. sudo install build-essential
+3. sudo apt install build-essential
 4. sudo apt install gnu-efi
 5. git clone https://github.com/serdeliuk/VirtualBiosMod
 6. cd VirtualBiosMod
 7. make
 
-After those steps you will have the VirtualBiosMod.efi which can be installed in your EFI partition and set a new boot option to run the file at boot time, or if you have Clover bootloader add the VirtualBiosMod.efi ot drivers folder and reboot, will be excuted just before clover min menu.
+After those steps you will have your own VirtualBiosMod.efi which can be installed in your EFI partition and set a new boot option to run the file at boot time, or if you have Clover bootloader add the VirtualBiosMod.efi ot drivers folder and reboot, will be excuted just before clover min menu.
 
 ### In order to add a new mod or change existing ones to match your own bios
 You will require tools provided in tools folder to save your own bios, extract the IFR and search for GUIDS, variables, offsets and values.
