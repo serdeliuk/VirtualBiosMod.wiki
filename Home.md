@@ -1,1 +1,1 @@
-Welcome to the VirtualBiosMod wiki!
+# This is the VirtualBiosMod HowTO!
