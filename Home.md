@@ -40,7 +40,7 @@ Now you should use ifrextract to export the sct file to readable text
 
 Congratulations, you have your own variables in readable text format, just open the pe32.sct.txt file in your prefered text editor and find desired infos.
 
-Please use this forum for questions https://www.tonymacx86.com/threads/guide-virtual-bios-mod-without-flash.300335/
+Please use this forum for questions [\[TOOL\] Virtual Bios Mod without flashing](https://www.tonymacx86.com/threads/guide-virtual-bios-mod-without-flash.300335/)
 
 Best regards,
 
