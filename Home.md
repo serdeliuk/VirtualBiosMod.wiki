@@ -4,7 +4,7 @@
 - In order to be able to compile the VirtualBiosMod and add features you will require to have a 64bit linux OS preferably Ubuntu 18LTS and install development tools
 1. sudo apt update
 2. sudo apt upgrade
-3. sudo apt install build-essential linux-headers
+3. sudo apt install build-essential
 4. sudo apt install gnu-efi
 5. git clone https://github.com/serdeliuk/VirtualBiosMod
 6. cd VirtualBiosMod
