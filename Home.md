@@ -10,7 +10,13 @@
 6. cd VirtualBiosMod
 7. make
 
-After those steps you will have your own VirtualBiosMod.efi which can be installed in your EFI partition and set a new boot option to run the file at boot time, or if you have Clover bootloader add the VirtualBiosMod.efi ot drivers folder and reboot, will be excuted just before clover min menu.
+I have added few tools to be able to test/run the VBM under Qemu without requirement to reboot after each modification.
+you need to install qemu first
+
+1. sudo apt-get install virt-manager libvirt-daemon ovmf
+2. Then run the `run-vbm.sh` script
+
+After those steps you will have your own VirtualBiosMod.efi which can be installed in your EFI partition and set a new boot option to run the file at boot time, or if you have Clover bootloader add the VirtualBiosMod.efi ot drivers folder and reboot, will be executed just before clover main menu.
 
 ### In order to add a new mod or change existing ones to match your own bios
 You will require tools provided in tools folder to save your own bios, extract the IFR and search for GUIDS, variables, offsets and values.
